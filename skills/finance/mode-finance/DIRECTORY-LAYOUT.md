@@ -1,6 +1,6 @@
 # Finance directory layout
 
-The fixed layout of `work/finance/`: its `_ai-docs/`, what agents know about the business, and the work folders beside it. This file is the map for every folder below, so they carry no `index.md` of their own; `_ai-docs/index.md` links its root files and points here. The folders every area has are in [[areas]], and every docs folder's own files in [[domain-modeling]]; the tree shows only what finance adds.
+The fixed layout of `work/finance/`: its `_ai-docs/`, what agents know about the business, and the work folders beside it. This file is the map for every folder below, so they carry no `+router.md` of their own; `_ai-docs/+router.md` links its root files and points here. The folders every area has are in [[areas]], and every docs folder's own files in [[domain-modeling]]; the tree shows only what finance adds.
 
 ```text
 work/finance/
