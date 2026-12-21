@@ -6,10 +6,10 @@ The fixed layout of `work/prose/`: its `_ai-docs/`, what agents know about the b
 work/prose/
 ├── _ai-docs/
 │   ├── voices/
-│   │   ├── index.md
+│   │   ├── +router.md
 │   │   └── <voice>/            # see [[prose-voice]]
 │   └── <content-type>/
-│       ├── index.md
+│       ├── +router.md
 │       ├── STRUCTURE.md
 │       ├── CONVENTIONS.md
 │       ├── HARD-RULES.md
@@ -45,7 +45,7 @@ Hard Rules always hold. When two Conventions, or a Convention and a Style, pull 
 
 ## A content type
 
-**`index.md`** lists its files, in the format [[domain-modeling]] gives:
+**`+router.md`** lists its files, in the format [[domain-modeling]] gives:
 
 ```md
 # <Content Type>
@@ -89,11 +89,11 @@ A skill for the content type may add files; each gets an entry in the router's b
 
 ## Setting up the area
 
-When `work/prose/` doesn't exist, create it with [[area-create]] (name `prose`). Then add `voices/index.md` in the format [[domain-modeling]] gives, titled `Voices`, and list it in `work/prose/_ai-docs/index.md`: `- [voices/](./voices/index.md): every voice the business writes in. Read before drafting.`
+When `work/prose/` doesn't exist, create it with [[area-create]] (name `prose`). Then add `voices/+router.md` in the format [[domain-modeling]] gives, titled `Voices`, and list it in `work/prose/_ai-docs/+router.md`: `- [voices/](./voices/+router.md): every voice the business writes in. Read before drafting.`
 
 ## Adding a content type
 
 1. If `work/prose/` doesn't exist, set up the area first.
 2. Create `work/prose/_ai-docs/<content-type>/` with every file above. Ask the operator for the `## Voice` settings; the Voice must exist under `voices/` first ([[prose-voice]]).
 3. Fill the files from the operator, and from the examples in its Voice's `examples/<content-type>/`.
-4. Add it to `work/prose/_ai-docs/index.md`, with its calibration status: `- [<content-type>/](./<content-type>/index.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`
+4. Add it to `work/prose/_ai-docs/+router.md`, with its calibration status: `- [<content-type>/](./<content-type>/+router.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`
