@@ -10,7 +10,7 @@ Turns a property into its Feature Sheet and MLS Remarks in nine steps. Each step
 
 ## Docs
 
-Everything about the business lives in `work/prose/_ai-docs/`: the listings content type in `listings/`, and the voice its `CONVENTIONS.md` names. Once setup has run, read `work/prose/_ai-docs/ROUTER.md`, `work/prose/_ai-docs/GLOSSARY.md` and `work/prose/_ai-docs/listings/ROUTER.md` before any step. Each step's reference names the files it needs from there.
+Everything about the business lives in `work/prose/_ai-docs/`: the listings content type in `listings/`, and the voice its `CONVENTIONS.md` names. Once setup has run, read `work/prose/_ai-docs/index.md`, `work/prose/_ai-docs/GLOSSARY.md` and `work/prose/_ai-docs/listings/index.md` before any step. Each step's reference names the files it needs from there.
 
 ## Vocabulary
 

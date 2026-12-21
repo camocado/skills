@@ -21,13 +21,13 @@ A **Voice** is how one person or business speaks on the page: personality, opini
 - **`CONVENTIONS.md`**: rules for this voice in every content type, ending in `## Avoid List`.
 - **`examples/<kind>/`**: this voice's pieces, a folder per kind of piece, named after its content type (`listings`, `newsletter`, `email`) even before that content type exists. Past pieces are files here, one per piece, with frontmatter `summary:`. Pieces a prose skill made stay in that skill's working folder, and `examples/<kind>/INDEX.md` links each one, so a piece's whole process stays in one place. A voice's examples are every file in its kind folders and every piece their `INDEX.md` links.
 
-`work/prose/_ai-docs/voices/ROUTER.md` lists every voice: `- [<voice>/](./<voice>/VOICE.md): <whose voice>.`
+`work/prose/_ai-docs/voices/index.md` lists every voice: `- [<voice>/](./<voice>/VOICE.md): <whose voice>.`
 
 ## Create a voice
 
 1. If `work/prose/_ai-docs/voices/` doesn't exist, set it up as Setting up the area in [[mode-prose]]'s `DIRECTORY-LAYOUT.md` says.
 2. Ask whose voice it is, and name the folder.
-3. Write the folder's files with `Status: not calibrated`, add the voice to `voices/ROUTER.md`, then calibrate.
+3. Write the folder's files with `Status: not calibrated`, add the voice to `voices/index.md`, then calibrate.
 
 ## Calibrate
 
@@ -42,7 +42,7 @@ A **Voice** is how one person or business speaks on the page: personality, opini
 
 ## Write in a voice
 
-1. Check `work/prose/_ai-docs/voices/ROUTER.md`, and use the Voice the content type's `CONVENTIONS.md` names unless the operator names another. Read its `VOICE.md` and `CONVENTIONS.md`.
+1. Check `work/prose/_ai-docs/voices/index.md`, and use the Voice the content type's `CONVENTIONS.md` names unless the operator names another. Read its `VOICE.md` and `CONVENTIONS.md`.
 2. Let it show as strongly as the content type's Voice Weight allows:
    - `low`: small habits only: an approval word, the odd question to change pace.
    - `medium`: how things are said, not what: the voice's rhythm, pet and approval words, its way of asking for action. No opinions, humour, asides or sign-off.
