@@ -4,6 +4,8 @@ A folder's router is its `index.md`: its entry point. Its job is navigation: an 
 
 ## Structure
 
+A new router starts like this. Once it is written, only its block is held to a rule: the title, the intro and the headings are the operator's to change.
+
 ```md
 # {Folder Name}
 
