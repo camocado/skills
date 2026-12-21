@@ -6,10 +6,10 @@ The fixed layout of `work/prose/`: its `_ai-docs/`, what agents know about the b
 work/prose/
 ├── _ai-docs/
 │   ├── voices/
-│   │   ├── ROUTER.md
+│   │   ├── index.md
 │   │   └── <voice>/            # see [[prose-voice]]
 │   └── <content-type>/
-│       ├── ROUTER.md
+│       ├── index.md
 │       ├── STRUCTURE.md
 │       ├── CONVENTIONS.md
 │       ├── HARD-RULES.md
@@ -45,19 +45,29 @@ Hard Rules always hold. When two Conventions, or a Convention and a Style, pull 
 
 ## A content type
 
-**`ROUTER.md`** lists its files:
+**`index.md`** lists its files, in the format [[domain-modeling]] gives:
 
 ```md
 # <Content Type>
 
+The <content type> content type: what every piece of it is held to.
+
+## Description
+
+<What pieces of this type are for, and who reads them.>
+
+## Router
+
+<!-- router -->
 - [STRUCTURE.md](./STRUCTURE.md): deliverables, lengths, and the Order. Read before planning or drafting.
 - [CONVENTIONS.md](./CONVENTIONS.md): the Voice it's written in, rules for every piece, and the Avoid List. Read before drafting or reviewing.
 - [HARD-RULES.md](./HARD-RULES.md): outside constraints. Read before drafting or reviewing.
 - [styles/](./styles/): one file per Style. Read the one chosen for the piece.
 - [examples/](./examples/): pieces kept for their Structure alone, in no voice. Read when planning the Order.
+<!-- /router -->
 ```
 
-A skill for the content type may add files; each gets a line in the router. A content type's terms go in `work/prose/_ai-docs/GLOSSARY.md`, under a heading for the content type.
+A skill for the content type may add files; each gets an entry in the router's block. A content type's terms go in `work/prose/_ai-docs/GLOSSARY.md`, under a heading for the content type.
 
 **`STRUCTURE.md`**: each deliverable with its length, marked hard or soft, then `## Order`: the fixed Order, or how each piece's is decided.
 
@@ -79,11 +89,11 @@ A skill for the content type may add files; each gets a line in the router. A co
 
 ## Setting up the area
 
-When `work/prose/` doesn't exist, create it with [[area-create]] (name `prose`). Then add `voices/ROUTER.md`, headed `# Voices`, and list it in `work/prose/_ai-docs/ROUTER.md`: `- [voices/](./voices/ROUTER.md): every voice the business writes in. Read before drafting.`
+When `work/prose/` doesn't exist, create it with [[area-create]] (name `prose`). Then add `voices/index.md` in the format [[domain-modeling]] gives, titled `Voices`, and list it in `work/prose/_ai-docs/index.md`: `- [voices/](./voices/index.md): every voice the business writes in. Read before drafting.`
 
 ## Adding a content type
 
 1. If `work/prose/` doesn't exist, set up the area first.
 2. Create `work/prose/_ai-docs/<content-type>/` with every file above. Ask the operator for the `## Voice` settings; the Voice must exist under `voices/` first ([[prose-voice]]).
 3. Fill the files from the operator, and from the examples in its Voice's `examples/<content-type>/`.
-4. Add it to `work/prose/_ai-docs/ROUTER.md`, with its calibration status: `- [<content-type>/](./<content-type>/ROUTER.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`
+4. Add it to `work/prose/_ai-docs/index.md`, with its calibration status: `- [<content-type>/](./<content-type>/index.md): <what it holds>. Open when writing one. <Calibrated, or what calibration still needs.>`
