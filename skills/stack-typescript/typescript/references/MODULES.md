@@ -24,11 +24,11 @@ Ask in order. The first yes decides.
 
 1. **Does a public declaration's type name it?** Public: hiding it would break the published types.
 2. **Would two public modules import each other to use it?** Internal, so both import it instead of each other. Effect keeps its runtime core in `internal/`, so `Effect`, `Exit` and `Cause` never import one another.
-3. **Do several public modules use it to do their work?** Internal. Effect's glob matcher sits behind `FileSystem`, `Glob` and `PathFilter`.
+3. **Is it a helper several modules share, with no meaning of its own to a caller?** Internal. Effect's glob matcher sits behind `FileSystem`, `Glob` and `PathFilter`. Being shared isn't enough: `PathFilter` is shared too, and public, because callers build one and pass it in.
 4. **Is it how one module works rather than what it offers**, something you could rewrite without any caller noticing, such as a parser, a codec, or the implementation a run picks? Internal, beside that module. Effect's `Base64` keeps its codec in `internal/base64.ts`.
 5. **Otherwise** callers name it and use it: public.
 
-**Which `internal/`:** the one in the source folder whose modules use it, such as `src/repo/internal/`, or `src/internal/` when several do. The package's `exports` block every one.
+**Which `internal/`:** the one in the source folder that owns the module, such as `src/repo/internal/`, even when another source folder imports it, as Effect's `http-api` imports from `http/internal/`. `src/internal/` is for what no one source folder owns. The package's `exports` block every one.
 
 **When unsure:** a Library picks internal. Making an internal module public later is a minor release, and the reverse breaks consumers. A CLI or an app publishes no modules, so it has no such bias: go by the answers.
 
