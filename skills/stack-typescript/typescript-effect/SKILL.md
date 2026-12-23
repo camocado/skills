@@ -31,7 +31,10 @@ packages share that version. Inside the package:
 Library code follows `src/`'s own patterns for identity:
 
 - **A type ID** is an unexported `"~<package>/<Module>[/<Name>]"` const, as in `src/Chunk.ts`. A
-  type-ID property marks identity, `typeof TypeId` or a variance struct, never data.
+  type-ID property marks what a value is: it holds `typeof TypeId` or a variance struct, never data.
+  Data goes in a property with a name, where a reader finds it. In an exported type, whatever the
+  property names is public too, so it never names an `@internal` type. A few modules in `src/` do
+  keep data under one, such as `SnapshotTypeId` in `src/ui/Query.ts`: don't copy those.
 - **An error** passes its module's type ID as its identifier, `` `${TypeId}/<Tag>` ``, and carries
   it as `readonly [TypeId] = TypeId`, as in `src/cli/CliError.ts`. A module whose errors are
   exported as a union exports a guard that checks for the type ID, as `isCliError` does.
