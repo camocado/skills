@@ -72,6 +72,8 @@ If the spec is missing, skip the Spec sub-agent and note this in the final repor
 
 ### 5. Aggregate
 
+First reproduce each failure a report says happens, such as a crash or a wrong output, by running the exact case it names. Correct a claim that doesn't hold, and say you did: a sub-agent's setup can differ from the operator's.
+
 Present the two reports under `## Standards` and `## Spec` headings, verbatim or lightly cleaned. Do **not** merge or rerank findings, because the two axes are deliberately separate (see _Why two axes_).
 
 End with a one-line summary: total findings per axis, and the worst issue _within each axis_ (if any). Don't pick a single winner across axes: that's the reranking the separation exists to prevent.

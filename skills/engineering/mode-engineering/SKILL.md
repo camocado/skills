@@ -15,6 +15,7 @@ A published package may ship a skill of its own, in `skills/<name>/` beside its 
 ## Rules
 
 - Starting any agent → the first line of its kickoff is `Read <path>/worker.md before anything else.`, with `<path>` the absolute path of this skill's folder. Name the skills the task needs in double brackets, like [[tdd]].
+- Trying an edit you won't keep, such as putting back the code from before a fix to compare → in a copy in your temp folder, with any `node_modules` symlinked, not copied. The operator may switch branches in this checkout while you work, and restoring a file there could lose their edits.
 - TypeScript work: writing, reviewing, running, or changing packages, scripts or dependencies → [[typescript]]
 
 ## Principles
